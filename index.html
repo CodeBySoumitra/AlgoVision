@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AlgoVision</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/visualizer.css">
+  <link rel="stylesheet" href="css/dark.css">
+</head>
+<body>
+  <header class="header">
+    <h1>AlgoVision</h1>
+    <p>Interactive Data Structure & Algorithm Visualizer
+    </p>
+  </header>
+
+<!-- control panel -->
+
+  <section class="controls">
+    <!-- Algorithm -->
+
+    <select  id="algorithm">
+      <option value="linear">Linear Search</option>
+      <option value="binary">Binary Search</option>
+      <option value="merge">Merge Sort</option>
+    </select>
+    
+    <!-- Array size -->
+    <input type="number" id="arraySize" min="5" max="50" value="20">
+
+    <!-- User array input -->
+    <input type="text" id="arrayInput" placeholder="Enter array (e.g. 5,7,4)">
+
+    <!-- Search -->
+    <input type="number" id="searchValue" placeholder="Search Element">
+
+    <!-- Speed -->
+    <label> Speed 
+      <input type="range" id="speed" min="100" max="1000" value="300">
+    </label>
+    
+    <!-- Button -->
+    <button id="generateBtn">Generate Random</button>
+    <button id="startBtn">Start</button>
+    <button id="pauseBtn">Pause</button>
+    <button id="resetBtn">Reset</button>
+  </section>
+  
+  <!-- Visualizer -->
+  <main>
+    <section id="arrayContainer" class="visualizer"></section>
+  </main>
+  
+  <!-- Statistics -->
+  <section class="stats">
+    <div class="card">
+      <h3>Status</h3>
+      <p id="status">Ready</p>
+    </div>
+
+    <div class="card">
+      <h3>Comparisons</h3>
+      <p id="comparisons">0</p>
+    </div>
+
+    <div class="card">
+      <h3>ExecutionTime</h3>
+      <p id="executionTime">0 ms</p>
+    </div>
+  </section>
+  <!-- Complexity -->
+  <section class="complexity">
+    <h2>Algorithm Complexity</h2>
+    <p id="timeComplexity"></p>
+    <p id="spaceComplexity"></p>
+  </section>
+
+  <!-- Description -->
+  <section class="description">
+    <h2>Description</h2>
+    <p id="description">Select an algorithm and press Start</p>
+  </section>
+
+  <!-- UTILS -->
+
+  <script src="utils/constants.js"></script>
+  <script src="utils/helpers.js"></script>
+  <script src="utils/animation.js"></script>
+
+    <!-- STATE -->
+
+  <script src="js/state.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/controls.js"></script>
+
+
+    <!-- COMPONENTS -->
+
+  <script src="components/arrayVisualizer.js"></script>
+  <script src="components/statsPanel.js"></script>
+
+
+    <!-- ALGORITHMS -->
+
+  <script src="algorithms/searching/linearSearch.js"></script>
+  <script src="algorithms/searching/binarySearch.js"></script>
+  <script src="algorithms/sorting/mergeSort.js"></script>
+
+    <!-- APP -->
+
+  <script src="js/app.js"></script>
+
+</body>
+</html>

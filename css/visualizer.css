@@ -1,0 +1,95 @@
+/* visualization */
+.visualizer{
+  width: 100%;
+  min-height: 450px;
+  background: #ffffff;
+  margin-top: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,.08);
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 5px;
+  padding: 20px;
+  overflow: hidden;
+}
+
+/* array bar */
+.bar{
+  width: 30px;
+  background:#3b82f6;
+  color: #ffffff;
+  border-radius: 8px 8px 0 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-bottom: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  transition: 
+      height .35s ease,
+      background-color .35s ease,
+      transform .25s ease;
+}
+
+/* searching colors */
+
+.active{
+  background: #f59e0b;
+  transform: scaleY(1.05);
+}
+
+.found{
+  background: #22c55e;
+}
+
+.not-found{
+  background:#ef4444;
+}
+
+/* sorting colors */
+.compare{
+  background: #8b5cf6;
+
+}
+.swap{
+  background:#ef4444;
+}
+.sorted{
+  background: #16a34a;
+}
+
+/* bar animation */
+.bar:hover{
+  transform: scaleY(1.08);
+}
+
+/* responsive */
+@media(max-width:992px){
+  .bar{
+    width:22px;
+    font-size:9px;
+  }
+}
+
+@media(max-width:768px){
+
+  .visualizer{
+    min-height:320px;
+    padding:15px;
+    gap:3px;
+  }
+
+  .bar{
+    width:15px;
+    font-size:8px;
+    padding-bottom:2px;
+  }
+}
+
+@media(max-width:480px){
+  .bar{
+    width:10px;
+    font-size:0;
+  }
+}

@@ -1,0 +1,77 @@
+/* dark mode */
+
+body.dark{
+    background:#0f172a;
+    color:#f8fafc;
+}
+
+/* header */
+
+body.dark .header h1{
+    color:#60a5fa;
+}
+
+body.dark .header p{
+    color:#cbd5e1;
+}
+
+/* card */
+
+body.dark .card,
+body.dark .complexity,
+body.dark .description,
+body.dark .visualizer{
+    background:#1e293b;
+    color:#f8fafc;
+}
+
+/* input field */
+
+body.dark input,
+body.dark select,
+body.dark button{
+    background:#334155;
+    color:#f8fafc;
+    border:1px solid #475569;
+}
+
+body.dark input::placeholder{
+    color:#94a3b8;
+}
+
+/* button hover */
+
+body.dark button:hover{
+    opacity:.9;
+}
+
+/* bar */
+
+body.dark .bar{
+    background:#3b82f6;
+}
+
+body.dark .active{
+    background:#f59e0b;
+}
+
+body.dark .found{
+    background:#22c55e;
+}
+
+body.dark .compare{
+    background:#8b5cf6;
+}
+
+body.dark .sorted{
+    background:#16a34a;
+}
+
+/* shadow */
+
+body.dark .card,
+body.dark .complexity,
+body.dark .description,
+body.dark .visualizer{
+    box-shadow:0 5px 15px rgba(0,0,0,.35);
+}
